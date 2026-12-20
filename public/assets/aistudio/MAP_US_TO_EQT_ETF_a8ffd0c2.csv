@@ -1,0 +1,73 @@
+No,US ETF,EQT ETF,NAME,ISIN,OCF%,ASSET CLASS
+52,BNDX,AGGU,Vanguard Total International Bond ETF,IE00BZ043R46,0.10%,Intl (ex-US) Total Bonds
+1,BTC,BCHN,Grayscale Bitcoin Mini Trust ETF,IE00BGBN6P67,0.07%,Bitcoin
+62,IEF,CBU0,iShares 7-10 Year Treasury Bond ETF,IE00B3VWN518,0.07%,US Treasury 7-10 Year
+61,IEI,CBU7,iShares 3-7 Year Treasury Bond ETF,IE00B3VWN393,0.07%,US Treasury 3-7 Year
+5,AAXJ,CEMA,iShares MSCI All Country Asia ex Japan ETF,IE00B5L8K969,0.20%,Asia ex-Japan
+19,QQQ,CNDX,"Invesco QQQ Trust, Series 1",IE00B53SZB19,0.30%,US Nasdaq
+21,QQQ,CNDX,iShares Russell 1000 Growth UCITS ETF USD (Acc),IE00B53SZB19,0.30%,US Growth
+47,CPER,COPX,United States Copper Index Fund,IE0003Z9E2Y3,0.55%,Copper
+57,LQD,CRPA,iShares iBoxx $ Inv Grade Corporate Bond ETF,IE00BFM6TB42,0.20%,US Corporate Bond
+58,SPLB,CRPA,State Street SPDR Portfolio Long Term Corp Bd ETF,IE00BFM6TB42,0.20%,US Long Term Corporate Bonds
+16,OEF,CSPX,iShares S&P 100 ETF,IE00B5BMR087,0.07%,S&P 100
+14,SPY,CSPX,State Street SPDR S&P 500 ETF Trust,IE00B5BMR087,0.07%,US Large Cap Blend (S&P 500)
+32,REET,DPYA,iShares Global REIT ETF,IE00BFM6T921,0.59%,Global REITs
+34,VNQ,DPYA,Vanguard Real Estate ETF,IE00BFM6T921,0.59%,US REITs
+31,XLRE,DPYA,Invesco Real Estate S&P US Sel Sctr UCITS ETF Acc,IE00BFM6T921,0.59%,US REIT
+63,TLT,DTLA,iShares 20+ Year Treasury Bond ETF,IE00BFM6TC58,0.07%,US Treasury 20+Year
+64,UST,DTLA,ProShares Ultra 7-10 Year Treasury,IE00BFM6TC58,0.07%,US Treasury 7-10 Year - 2x Lev.
+8,EEM,EIMI,iShares MSCI Emerging Markets ETF,IE00BKM4GZ66,0.18%,Emerging Markets
+42,EEMV,EMMV,iShares MSCI Emerging Markets Min Vol Factor ETF,IE00B8KGV557,0.40%,EM Minimum Volatility
+40,EVLU,EMVL,iShares MSCI Emerging Markets Value Factor ETF,IE00BG0SKF03,0.40%,EM Value
+69,EWY,FLRK,Franklin FTSE Korea UCITS ETF,IE00BHZRR030,0.09%,Korea
+56,HYG,HYLA,iShares iBoxx $ High Yield Corporate Bond ETF,IE00BYWZ0440,0.50%,US High Yield Corporate Bonds
+44,GLD,IAUP,SPDR Gold Trust,IE00B6R52036,0.55%,Gold
+54,BSV,IBTA,Vanguard Short-Term Bond ETF,IE00BYXPSP02,0.07%,US Short Term Total Bonds
+60,SHY,IBTA,iShares 1-3 Year Treasury Bond ETF,IE00BYXPSP02,0.07%,US Treasury 1-3 Year
+68,EPP,ICGA,iShares MSCI China UCITS ETF USD (Acc),IE00BJ5JPG56,0.28%,China
+48,DBC,ICOM,Invesco DB Commodity Index Tracking Fund,IE00BDFL4P12,0.19%,Broad Commodities
+66,TIP,IDTP,iShares TIPS Bond ETF,IE00B1FZSC47,0.10%,US Inflation Linked Bonds
+65,WIP,IGIL,State Street SPDR FTSE Intl Govt IP Bd ETF,IE00B3B8PX14,0.20%,Intl (ex-US) Infl. Linked Bonds
+67,HEWJ,IJPD,iShares MSCI Japan USD Hedged UCITS ETF,IE00BCLWRG39,0.64%,Japan
+33,MBB,IMBA,iShares US Mortgage Backed Securities,IE00BYXYYN70,0.28%,US Inv. Grade Mortgage Backed
+72,ISPY,ISPY,L&G Cyber Security UCITS ETF,IE00BYPLS672,0.69%,Cybersecurity
+53,BND,IUAA,Vanguard Total Bond Market ETF,IE00BYXYYM63,0.25%,US Total Bonds
+24,XLY,IUCD,State Street Consumer Disc Sel Sect SPDR ETF,IE00B4MCHD36,0.15%,US Consumer Discretionary
+23,XLC,IUCM,State Street Com Svc Sel Sec SPDR ETF,IE00BDDRF478,0.15%,US Communication Services
+25,XLP,IUCS,State Street Consumer Staples Sel Sect SPDR ETF,IE00B40B8R38,0.15%,US Consumer Staples
+26,XLE,IUES,State Street Energy Select Sector SPDR ETF,IE00B42NKQ00,0.15%,US Energy
+27,XLF,IUFS,State Street Financial Sel Sec SPDR ETF,IE00B4JNQZ49,0.15%,US Financials
+28,XLV,IUHC,State Street Health Care Select Sector SPDR ETF,IE00B43HR379,0.15%,US Healthcare
+29,XLI,IUIS,State Street Industrial Select Sector SPDR ETF,IE00B4LN9N13,0.15%,US Industrials
+22,XLK,IUIT,State Street Technology Select Sector SPDR ETF,IE00B3WJKG14,0.15%,US Technology
+37,MTUM,IUMO,Betashares Australian Momentum ETF,IE00BD1F4N50,0.20%,World Momentum Factor
+43,QUAL,IUQA,VanEck MSCI International Quality ETF,IE00BD1F4L37,0.20%,US Quality Factor
+30,XLU,IUUS,State Street Utilities Select Sector SPDR ETF,IE00B4KBBD01,0.15%,US Utilities
+39,IUSV,IUVL,iShares Core S&P US Value ETF,IE00BD1F4M44,0.20%,US Value
+4,URTH,IWDA,iShares MSCI World ETF,IE00B4L5Y983,0.20%,World Developed Countries
+36,IMTM,IWMO,iShares MSCI Intl Momentum Factor ETF,IE00BP3QZ825,0.25%,Intl (ex US-CA) Momentum Factor
+35,MTUM,IWMO,Betashares Australian Momentum ETF,IE00BP3QZ825,0.25%,World Momentum Factor
+38,VEU,IWVL,Vanguard FTSE All-World ex US ETF,IE00BP3QZB59,0.25%,World Value Factor
+17,VTV,IWVL,Vanguard Morningstar Value ETF,IE00BP3QZB59,0.25%,US Large Cap Value
+9,EMB,JPEA,iShares JPMorgan USD Emerging Markets Bond ETF,IE00BYXYYK40,0.45%,Emerging Markets Gov. Bonds
+71,NATP,NATP,Future of Defence UCITS ETF,IE000OJ5TQP4,0.49%,Defence
+2,PFF,PRFD,Invesco Preferred Shares UCITS ETF,IE00BDVJF675,0.50%,US Preferred Stocks
+45,XLB,WMAT,State Street SPDR MSCI Wrld Matrls (Acc) UCITS ETF,IE00BYTRRF33,0.30%,World Materials
+70,RBOT,RBTX,iShares Automation & Robotics USD (Acc) UCITS ETF,IE00BYZK4552,0.40%,Robotics
+46,SLV,SILV,iShares Silver Trust,IE000UL6CLP7,0.65%,Silver
+41,USMV,SPMV,iShares MSCI USA Min Vol Factor ETF,IE00B6SPMN59,0.20%,US Minimum Volatility
+51,DES,USSC,WisdomTree US SmallCap Dividend Fund,IE00BSPLC413,0.30%,US Small Cap High Dividend
+18,IJS,USSC,iShares S&P Small-Cap 600 Value ETF,IE00BSPLC413,0.30%,US Small Cap Value
+13,ESGV,V3AA,Vanguard ESG US Stock ETF,IE00BNG8L278,0.24%,US ESG Stocks
+7,VPL,VAPU,Vanguard FTSE Pacific ETF,IE00BK5BQZ41,0.15%,Pacific
+59,BIL,VDST,Vanguard US Treasury 0-1 Year Bond UCITS ETF,IE00BLRPPV00,0.05%,US T-Bill 1-3 Months
+55,GOVT,VDTA,Vanguard USD Treasury Bond UCITS ETF,IE00BGYWFS63,0.05%,US Government Bonds
+50,DWX,VHYA,State Street SPDR S&P International Dividend ETF,IE00BK5BR626,0.29%,Intl (ex-US) High Dividend
+15,VOO,VUAA,Vanguard S&P 500 ETF,IE00BFMXXD54,0.07%,US Total Stock Market
+6,VGK,VWCG,Vanguard FTSE Europe ETF,IE00BK5BQX27,0.10%,Europe
+3,VT,VWRA,Vanguard Total World Stock ETF,IE00BK5BQT80,0.14%,World All Countries
+49,GSG,WCOA,WisdomTree Enhanced Commodity Acc UCITS ETF,IE00BYMLZY74,0.23%,Broad Commodities
+11,DLS,WSML,WisdomTree International SmallCap Dividend Fund,IE00BF4RFH31,0.35%,Intl (ex-US-CA) Small Cap Divd.
+12,IJR,WSML,iShares Core S&P Small-Cap ETF,IE00BF4RFH31,0.35%,US Small Cap Blend
+10,SCZ,WSML,iShares MSCI EAFE Small Cap ETF,IE00BF4RFH31,0.35%,EAFE Small Cap
+20,RSP,XDEW,Invesco S&P 500 Equal Weight ETF,IE00BLNMYC90,0.15%,US Equal Weight

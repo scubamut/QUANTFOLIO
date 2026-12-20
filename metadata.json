@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix ⚫ QuantFolio — Portfolio Analysis Dashboard (2)",
+  "description": "Interactive ETF portfolio analysis dashboard with live Yahoo Finance market data, rebalancing backtests, TA-Lib technical indicators, buy/sell signals, drawdown charts, rolling statistics, and institutional risk metrics.\n\nPROBLEMS:\n1. Remove JustETF and Notes columns from source CSV\n2. Add Import CSV to replace 72 ETF Map, if necessary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
